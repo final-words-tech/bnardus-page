@@ -141,7 +141,7 @@ if (gl) {
     });
   }
 
-  fetch('aurora.glsl?v=2')
+  fetch('aurora.glsl?v=3')
     .then((res) => (res.ok ? res.text() : Promise.reject(new Error('Failed to load aurora.glsl'))))
     .then(start)
     .catch((err) => console.warn('Aurora background unavailable:', err));
